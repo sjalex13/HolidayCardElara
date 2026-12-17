@@ -35,9 +35,9 @@ export function StoryChapters() {
       <div className="wrap story-grid">
         <Reveal className="story-copy">
           <p className="eyebrow"><span /> The Beginning</p>
-          <h1 className="hero-title" id="beginning-heading" tabIndex={-1}>Beyond Where <em>I Began</em></h1>
-          <p className="story-lead">{card.subtitle}</p>
-          <p>A coconut, a wide ocean, and the quiet courage it takes to begin again.</p>
+          <h1 className="hero-title" id="beginning-heading" tabIndex={-1}>Beyond Where <em>We Began</em></h1>
+          <p className="story-lead">Let Us Shoot For The Moon</p>
+          <p>Success Is Ours</p>
           <div className="story-actions">
             <a className="button button-green" href="#film">Watch the film <ArrowRight size={17} /></a>
             <a className="text-button" href="#roots">Explore the story <ArrowDown size={16} /></a>
@@ -193,7 +193,7 @@ export function Footer() {
 
   return <footer className="footer">
     <div className="wrap footer-inner">
-      <p className="footer-signature">With gratitude, from Elara</p>
+      <p className="footer-signature">With gratitude, from Elara Kochi</p>
       <div className="flex flex-wrap justify-center items-center gap-x-8 gap-y-1">
         <button className="text-button" onClick={share}>{shareState === 'Link copied' ? <Check size={17} /> : <Share2 size={17} />} Share the card</button>
         <a className="text-button" href="#beginning"><ArrowUp size={17} /> Back to top</a>
